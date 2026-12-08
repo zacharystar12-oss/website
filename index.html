@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #02fbff74;
+    }
+    h1 {
+        color: #8F43DB;
+        text-align: center;
+    }
+    
+    .lead {
+        color: #E33BBC;
+        font-size: 20px;
+    }
+	.container {
+        margin: 20px;
+        text-align: justify;
+        align-items: center;
+        display: flex;
+        font-family: Arial;
+        gap: 10px;
+		}
+
+	.sale {
+		border: 2px solid #8F43DB;
+         border-radius: 10px;
+        background-color: #ffffff;
+		padding: 20px;
+		width: 400px;
+	}
+
+    .laptop {
+        width: 300px;
+        text-align: justify;
+        align-items: center;
+        gap: 10px;
+    }
+
+     .laptop:hover{
+        transform: scale(1.1);
+        transition: transform 0.3s ease;
+    }
+
+    .welcome {
+        font-size: 18px;
+        color: #555;
+    }
+
+    .nav-list {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      border-bottom: 1px solid #000000;
+    }
+
+    .brand {
+      font-weight: 700;
+      text-decoration: none;
+      color: #111827;
+    }
+
+    .nav-list a {
+        font-weight: bold;
+      text-decoration: none;
+      color: #374151;
+    }
+
+    .nav-list a:hover {
+      color: #2563eb;
+    }
+    .btn{
+            background-color: #8F43DB;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover{
+            background-color: #5d00ff;
+        }
+         footer{
+        border-radius: 20px;
+      background:#05424374;
+    }
+
+    .footercontainer{
+      padding: 50px 30px 20px;
+    }
+
+    .socialmediaicon{
+      display: flex;
+      justify-content: center;
+    }
+
+    .socialmediaicon a{
+      text-decoration: none;
+      padding: 10px;
+      background: white;
+      margin: 10px;
+      border-radius: 50px;
+    }
+    .socialmediaicon a i{
+      /* font-size: 2em; */
+      color: black;
+    }
+
+    .socialmediaicon a:hover{
+      transform: scale(1.2);
+      transition: all 0.3s ease-in-out;
+    }
+    .socialmediaicon a:hover i{
+      transition: all 0.3s ease-in-out;
+        transform: scale(1.2)
+    }
+
+    .footernav ul{
+      display: flex;      
+      justify-content: center;
+    }
+
+    .footerbtm{
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+    .design{
+      opacity: 0.5;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 400;
+    }
+    .contact{
+        text-align: center;
+        font-size: 20px;
+        font-weight: 700; 
+    }
+</style>
+<header>
+    <a class="brand" href="/">My Laptop Store</a>
+    <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="signup.html">signup</a></li>
+            <li><a href="login.html">login</a></li>
+            <li><a href="check out.html">check out</a></li>
+            <li><a href="support.html">Contact</a></li>
+            <li><a href="admin.html">adminpanel</a></li>
+        </ul>
+    </nav>
+</header>
+<body>
+<p class="lead">Good laptops at affordable prices.</p><hr>
+
+<p class="welcome">Welcome to our laptop store! We offer a wide range of high-quality laptops to suit your needs. 
+    Whether you're a student, professional, or gamer, we have the perfect laptop for you. Browse our selection and 
+    find the ideal device that fits your lifestyle and budget.</p>
+
+
+<div class="container">
+
+<div class="sale">
+<h2> <font color="#8F43DB"> Lenovo Yoga 7i 2-in-1-</h2>
+    <img src="imgs/Lenovo Yoga 7i 2-in-1.jpg" alt="Student Laptop" class="laptop">
+    <ul>
+        <li>Processor: Intel Core i9</li>
+        <li>Memory: 16GB RAM</li>
+        <li>Storage: 512GB SSD</li>
+        <li>price: $1,299.99</li>
+    </ul></font>
+<input type="button" value="Buy Now" onclick="window.location.href='check out.html'" class="btn">
+</div>
+
+
+<div class="sale">
+<h2><font color="#8F43DB"> ROG Strix G16 </h2>
+    <img src="imgs/ROG Strix G16.webp" alt="Student Laptop" class="laptop">
+    <ul>
+        <li>Processor: ryzen 7 7840HS</li>
+        <li>Memory: 16GB RAM</li>
+        <li>Storage: 512GB SSD</li>
+        <li>price: $2,189.97</li>
+    </ul></font>
+<input type="button" value="Buy Now" onclick="window.location.href='check out.html'" class="btn">
+</div>
+
+<div class="sale">
+<h2><font color="#8F43DB"> MacBook Pro PROLED XDR </h2>
+    <img src="imgs/MacBook Pro PROLED XDR Display.jpg" alt="Student Laptop" class="laptop">
+    <ul>
+        <li>Processor: Apple M1 Pro</li>
+        <li>Memory: 16GB RAM</li>
+        <li>Storage: 512GB SSD</li>
+        <li>price: $3,399.00</li>
+    </ul></font>
+<input type="button" value="Buy Now" onclick="window.location.href='check out.html'" class="btn">
+</div>
+ </div>
+<hr>
+<footer>
+  <div class="footercontainer">
+    <p class="contact">contact us here!</p>
+    <div class="socialmediaicon">
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+      <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-telegram"></i></a>
+    </div>
+    </div>
+</footer>
+</body>
+</html>
