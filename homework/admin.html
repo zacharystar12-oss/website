@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Panel</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #02fbff74; 
+        }
+
+        h2 { 
+            color: #8F43DB; 
+        }
+        .lead { 
+            color: #E33BBC; 
+            font-size: 20px; 
+        }
+
+        header {
+            
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid #000;
+        }
+        .brand { 
+            color: #111827; 
+            font-size: 20px;
+        }
+
+        .nav-list { 
+            display: flex; 
+            gap: 1.5rem; 
+            list-style: none; 
+            margin: 0; 
+            padding: 0; 
+            color: #374151; 
+        }
+
+        .nav-list a{
+            font-weight: bold;
+            color:#374151;
+            text-decoration: none;
+        }
+
+        .nav-list a:hover { 
+            color: #2563eb; 
+        }
+
+        .box {
+            border: 2px solid #8F43DB;
+            border-radius: 10px;
+            background: #fff;
+            padding: 20px;
+            margin: 20px;
+            color: #8F43DB;
+        }
+        input { padding: 8px; 
+            margin: 5px 5px 5px 0; 
+            border: 1px solid #8F43DB; 
+            border-radius: 5px; 
+        }
+
+        table { width: 100%; 
+            border-collapse: collapse;
+        }
+        th, td { 
+            padding: 10px; 
+            border-bottom: 1px solid #ddd; 
+            text-align: left;
+        }
+        .btn{
+            background-color: #8F43DB;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .btn:hover{
+            background-color: #5d00ff;
+        }
+        
+    </style>
+</head>
+<body>
+<header>
+    <a class="brand" href="/">My Laptop Store</a>
+    <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="signup.html">signup</a></li>
+            <li><a href="login.html">login</a></li>
+            <li><a href="check out.html">check out</a></li>
+            <li><a href="support.html">Contact</a></li>
+            <li><a href="admin.html">adminpanel</a></li>
+        </ul>
+    </nav>
+</header>
+
+<p class="lead">Manage your laptops.</p><hr>
+
+<div class="box">
+    <h2>Add Laptop</h2>
+    <form>
+        <input type="text" placeholder="Laptop name">
+        <input type="text" placeholder="Processor">
+        <input type="text" placeholder="Memory">
+        <input type="text" placeholder="Storage">
+        <input type="number" placeholder="Price">
+        <input type="submit" value="Save" class="btn">
+    </form>
+</div>
+
+<div class="box">
+    <h2>All Laptops</h2>
+    <!-- th = the cell of the header of a table
+         tr = table row it goes up down
+         td = column it goes left right -->
+        <table>
+        <tr><th>Name</th><th>Processor</th><th>Memory</th><th>Storage</th><th>Price</th><th>Actions</th></tr>
+        <tr>
+            <td>Lenovo Yoga 7i 2-in-1</td><td>Intel Core i9</td><td>16GB RAM</td><td>512GB SSD</td><td>$1,299.99</td>
+            <td><a href="">Edit</a> | <a href="">Delete</a></td>
+        </tr>
+        <tr>
+            <td>ROG Strix G16</td><td>Ryzen 7 7840HS</td><td>16GB RAM</td><td>512GB SSD</td><td>$2,189.97</td>
+            <td><a href="">Edit</a> | <a href="">Delete</a></td>
+        </tr>
+        <tr>
+            <td>MacBook Pro PROLED XDR</td><td>Apple M1 Pro</td><td>16GB RAM</td><td>512GB SSD</td><td>$3,399.00</td>
+            <td><a href="">Edit</a> | <a href="">Delete</a></td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
